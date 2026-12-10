@@ -4,6 +4,7 @@ date: 2026-09-15
 tags:
   - ксак
 draft: false
+semester: 3
 ---
 # Центральний процесор та арифметико-логічний пристрій (АЛП)
 
@@ -112,6 +113,34 @@ graph TD
 
 > [!exam] На іспиті
 > Часте формулювання питання: "поясніть, чому АЛП вважають комбінаційною, а не послідовнісною схемою, і як тоді процесор узагалі щось запам'ятовує між тактами". Правильна відповідь спирається саме на розділення ролей із цієї лекції: сам АЛП дійсно комбінаційний і нічого не зберігає, а пам'ять між тактами забезпечують окремі послідовнісні вузли – регістри, зібрані з тригерів.
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/1I5ZMmrOfnA" title="How Computers Calculate - the ALU: Crash Course Computer Science #5" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>How Computers Calculate - the ALU: Crash Course Computer Science #5</b> · CrashCourse · англ., є субтитри — як АЛП додає й порівнює числа · <a href="https://www.youtube.com/watch?v=1I5ZMmrOfnA">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/FZGugFqdr60" title="The Central Processing Unit (CPU): Crash Course Computer Science #7" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>The Central Processing Unit (CPU): Crash Course Computer Science #7</b> · CrashCourse · англ., є субтитри — цикл вибірки, декодування й виконання команди · <a href="https://www.youtube.com/watch?v=FZGugFqdr60">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Додайте вручну двійкові числа 0110 1011 та 0101 0110. Визначте значення прапорців Z, C, N та V після операції.
+> 2. Спробуйте навчальний симулятор процесора [CPU Visual Simulator](https://cpuvisualsimulator.github.io/) або [Little Man Computer](https://peterhigginson.co.uk/lmc/): напишіть програму, що додає два введені числа.
+> 3. Запустіть `lscpu` (Linux) або [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) (Windows) і знайдіть кількість регістрів загального призначення для своєї архітектури в документації.
+
+> [!sources] Джерела й що почитати далі
+> - [From Nand to Tetris](https://www.nand2tetris.org/) — безкоштовний курс і симулятор: збираєте комп'ютер з елементів NAND (є в РНП)
+> - [Build an 8-bit computer — Ben Eater](https://eater.net/8bit/) — процесор на макетних платах, детальні відео до кожного вузла
+> - [Code: The Hidden Language of Computer Hardware and Software](https://www.charlespetzold.com/code/) — Чарльз Петцольд — від азбуки Морзе до процесора, найкраща популярна книга з теми
+
+<!-- /rv:extra -->
 
 ## Контрольні питання
 

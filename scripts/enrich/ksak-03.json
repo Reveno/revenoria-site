@@ -1,0 +1,43 @@
+{
+  "file": "courses/computer-architecture/lectures/03-lohichni-elementy-and-or-not-nand-nor-xor.md",
+  "videos": [
+    {
+      "id": "gI-qXk7XojA",
+      "lang": "англ., є субтитри",
+      "note": "булева логіка й логічні вентилі"
+    },
+    {
+      "id": "sTu3LwpF6XI",
+      "lang": "англ.",
+      "note": "збирає NOT, NAND і XOR з транзисторів просто на макетній платі"
+    }
+  ],
+  "practice": [
+    "У [CircuitVerse](https://circuitverse.org/simulator) зберіть NOT, AND та OR, використовуючи **лише** елементи NAND. Скільки NAND знадобилося на кожен?",
+    "Побудуйте XOR з чотирьох NAND і перевірте таблицю істинності для всіх чотирьох комбінацій входів.",
+    "Пройдіть перший розділ [Nand to Tetris](https://www.nand2tetris.org/project01) (Project 1): реалізуйте Not, And, Or, Xor, Mux мовою HDL у їхньому симуляторі.",
+    "Знайдіть даташит мікросхеми 74HC00 і визначте: скільки в ній вентилів, яке живлення й яка типова затримка поширення сигналу."
+  ],
+  "sources": [
+    {
+      "title": "From Nand to Tetris",
+      "url": "https://www.nand2tetris.org/",
+      "note": "безкоштовний курс і симулятор: збираєте комп'ютер з елементів NAND (є в РНП)"
+    },
+    {
+      "title": "CircuitVerse",
+      "url": "https://circuitverse.org/simulator",
+      "note": "онлайн-симулятор логічних схем для практикуму"
+    },
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "url": "https://www.charlespetzold.com/code/",
+      "note": "Чарльз Петцольд — від азбуки Морзе до процесора, найкраща популярна книга з теми"
+    },
+    {
+      "title": "Logic gate — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate",
+      "note": "умовні позначення ANSI та IEC поруч"
+    }
+  ]
+}

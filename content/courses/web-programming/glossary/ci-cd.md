@@ -5,6 +5,7 @@ tags:
   - глосарій
   - веб-програмування
 draft: false
+semester: 7
 ---
 # CI/CD
 

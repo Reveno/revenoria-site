@@ -5,6 +5,7 @@ tags:
   - ксм
   - у-роботі
 draft: false
+semester: 6
 ---
 # Автентифікація: Kerberos, RADIUS, 802.1X
 

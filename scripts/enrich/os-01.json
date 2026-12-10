@@ -1,0 +1,37 @@
+{
+  "file": "courses/operating-systems/lectures/01-vstup-do-operatsiinykh-system.md",
+  "videos": [
+    {
+      "id": "26QPDBe-NB8",
+      "lang": "англ., є субтитри",
+      "note": "від пакетної обробки до багатозадачності"
+    }
+  ],
+  "practice": [
+    "Запустіть Linux без встановлення в браузері — [JSLinux](https://bellard.org/jslinux/) — і виконайте `uname -a`, `cat /proc/cpuinfo`, `ps aux`.",
+    "У Windows відкрийте «Диспетчер завдань» → «Подробиці»: знайдіть процеси `System` та `explorer.exe`. Чим вони відрізняються з погляду режиму ядра й режиму користувача?",
+    "Виконайте `strace -c ls` у Linux (або WSL) і подивіться, скільки системних викликів робить навіть найпростіша команда.",
+    "Заповніть таблицю: Linux, Windows, macOS, Android — тип ядра, рік появи, ліцензія, де використовується."
+  ],
+  "sources": [
+    {
+      "title": "Operating Systems: Three Easy Pieces",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+      "note": "безкоштовний підручник — найкращий старт"
+    },
+    {
+      "title": "Linux Journey",
+      "url": "https://linuxjourney.com/",
+      "note": "інтерактивний курс з Linux"
+    },
+    {
+      "title": "Operating Systems and You: Becoming a Power User (Google)",
+      "url": "https://www.coursera.org/learn/os-power-user",
+      "note": "курс з РНП"
+    },
+    {
+      "title": "JSLinux",
+      "url": "https://bellard.org/jslinux/"
+    }
+  ]
+}

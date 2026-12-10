@@ -1,0 +1,35 @@
+{
+  "file": "courses/neural-networks/lectures/06-optymizatsiia-ta-hradiientnyi-spusk.md",
+  "videos": [
+    {
+      "id": "IHZwWFHWa-w",
+      "lang": "англ., є субтитри",
+      "note": "візуальне пояснення градієнтного спуску"
+    }
+  ],
+  "practice": [
+    "Пограйтеся з [TensorFlow Playground](https://playground.tensorflow.org/): поставте швидкість навчання 3, потім 0.001. Опишіть, що відбувається з кривою втрат у кожному випадку.",
+    "У [Google Colab](https://colab.research.google.com/) реалізуйте градієнтний спуск для функції f(x) = (x − 3)² з кроком 0.1, стартуючи з x = 10. За скільки ітерацій |x − 3| < 0.001?",
+    "Порівняйте SGD, Momentum та Adam на тій самій задачі в Keras (`optimizer=`) і побудуйте графік втрат за епохами."
+  ],
+  "sources": [
+    {
+      "title": "Neural Networks and Deep Learning, розд. 1",
+      "url": "http://neuralnetworksanddeeplearning.com/chap1.html",
+      "note": "безкоштовна книга Майкла Нільсена"
+    },
+    {
+      "title": "An overview of gradient descent optimization algorithms",
+      "url": "https://www.ruder.io/optimizing-gradient-descent/",
+      "note": "Себастьян Рудер — огляд SGD, Momentum, Adam"
+    },
+    {
+      "title": "TensorFlow Playground",
+      "url": "https://playground.tensorflow.org/"
+    },
+    {
+      "title": "Dive into Deep Learning: Optimization",
+      "url": "https://d2l.ai/chapter_optimization/index.html"
+    }
+  ]
+}

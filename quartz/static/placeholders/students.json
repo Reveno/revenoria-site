@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Олена Коваль",
+    "group": "21 ПР1",
+    "avg": 4.8,
+    "email": "student1@example.com",
+    "avatar": "avatar-1.svg"
+  },
+  {
+    "id": 2,
+    "name": "Андрій Мельник",
+    "group": "21 ПР1",
+    "avg": 4.2,
+    "email": "student2@example.com",
+    "avatar": "avatar-2.svg"
+  },
+  {
+    "id": 3,
+    "name": "Марія Шевчук",
+    "group": "21 ПР2",
+    "avg": 4.6,
+    "email": "student3@example.com",
+    "avatar": "avatar-3.svg"
+  },
+  {
+    "id": 4,
+    "name": "Дмитро Бондаренко",
+    "group": "21 ПР2",
+    "avg": 3.9,
+    "email": "student4@example.com",
+    "avatar": "avatar-4.svg"
+  },
+  {
+    "id": 5,
+    "name": "Софія Ткаченко",
+    "group": "25 ОКС1",
+    "avg": 4.9,
+    "email": "student5@example.com",
+    "avatar": "avatar-1.svg"
+  },
+  {
+    "id": 6,
+    "name": "Іван Кравченко",
+    "group": "25 ОКС1",
+    "avg": 4.1,
+    "email": "student6@example.com",
+    "avatar": "avatar-2.svg"
+  },
+  {
+    "id": 7,
+    "name": "Анна Олійник",
+    "group": "25 ОКС2",
+    "avg": 4.4,
+    "email": "student7@example.com",
+    "avatar": "avatar-3.svg"
+  },
+  {
+    "id": 8,
+    "name": "Максим Лисенко",
+    "group": "25 ОКС2",
+    "avg": 3.7,
+    "email": "student8@example.com",
+    "avatar": "avatar-4.svg"
+  }
+]

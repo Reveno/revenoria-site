@@ -4,6 +4,7 @@ date: 2026-09-15
 tags:
   - ксак
 draft: false
+semester: 3
 ---
 # Логічні елементи: AND, OR, NOT, NAND, NOR, XOR
 
@@ -212,6 +213,36 @@ draft: false
 > 12. Від чого залежить динамічна споживана потужність КМОП-схеми?
 > 13. Що означає позначення 74HC08?
 > 14. Чому невикористані входи не можна лишати вільними та як їх під'єднати?
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/gI-qXk7XojA" title="Boolean Logic &amp; Logic Gates: Crash Course Computer Science #3" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Boolean Logic &amp; Logic Gates: Crash Course Computer Science #3</b> · CrashCourse · англ., є субтитри — булева логіка й логічні вентилі · <a href="https://www.youtube.com/watch?v=gI-qXk7XojA">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/sTu3LwpF6XI" title="Making logic gates from transistors" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Making logic gates from transistors</b> · Ben Eater · англ. — збирає NOT, NAND і XOR з транзисторів просто на макетній платі · <a href="https://www.youtube.com/watch?v=sTu3LwpF6XI">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. У [CircuitVerse](https://circuitverse.org/simulator) зберіть NOT, AND та OR, використовуючи **лише** елементи NAND. Скільки NAND знадобилося на кожен?
+> 2. Побудуйте XOR з чотирьох NAND і перевірте таблицю істинності для всіх чотирьох комбінацій входів.
+> 3. Пройдіть перший розділ [Nand to Tetris](https://www.nand2tetris.org/project01) (Project 1): реалізуйте Not, And, Or, Xor, Mux мовою HDL у їхньому симуляторі.
+> 4. Знайдіть даташит мікросхеми 74HC00 і визначте: скільки в ній вентилів, яке живлення й яка типова затримка поширення сигналу.
+
+> [!sources] Джерела й що почитати далі
+> - [From Nand to Tetris](https://www.nand2tetris.org/) — безкоштовний курс і симулятор: збираєте комп'ютер з елементів NAND (є в РНП)
+> - [CircuitVerse](https://circuitverse.org/simulator) — онлайн-симулятор логічних схем для практикуму
+> - [Code: The Hidden Language of Computer Hardware and Software](https://www.charlespetzold.com/code/) — Чарльз Петцольд — від азбуки Морзе до процесора, найкраща популярна книга з теми
+> - [Logic gate — Wikipedia](https://en.wikipedia.org/wiki/Logic_gate) — умовні позначення ANSI та IEC поруч
+
+<!-- /rv:extra -->
 
 ## Назад
 

@@ -5,6 +5,7 @@ tags:
   - практична
   - нейронні-мережі
 draft: false
+semester: 7
 ---
 # Класифікація одягу на наборі даних Fashion-MNIST
 

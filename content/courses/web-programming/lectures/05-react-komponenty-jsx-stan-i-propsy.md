@@ -4,6 +4,7 @@ date: 2026-08-11
 tags:
   - веб-програмування
 draft: false
+semester: 7
 ---
 # React – компоненти, JSX, стан і пропси
 

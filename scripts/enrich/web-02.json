@@ -1,0 +1,36 @@
+{
+  "file": "courses/web-programming/lectures/02-javascript-es2024.md",
+  "videos": [
+    {
+      "id": "DHjqpvDnNGE",
+      "lang": "англ.",
+      "note": "JavaScript за 100 секунд"
+    }
+  ],
+  "practice": [
+    "Кожен приклад коду в цій лекції можна запустити кнопкою «Спробувати тут» під ним — змініть значення й подивіться на результат у консолі.",
+    "Напишіть функцію `average(marks)`, що повертає середній бал масиву оцінок, використовуючи `reduce`. Перевірте на порожньому масиві — що повернеться і як це виправити?",
+    "Розв'яжіть 5 задач рівня 8 kyu на [Codewars](https://www.codewars.com/?language=javascript).",
+    "Прочитайте розділ «Основи JavaScript» на [uk.javascript.info](https://uk.javascript.info/first-steps) і виконайте завдання в кінці кожної статті."
+  ],
+  "sources": [
+    {
+      "title": "Сучасний підручник з JavaScript",
+      "url": "https://uk.javascript.info/",
+      "note": "українською, найповніший безкоштовний ресурс"
+    },
+    {
+      "title": "MDN: JavaScript",
+      "url": "https://developer.mozilla.org/uk/docs/Web/JavaScript"
+    },
+    {
+      "title": "Eloquent JavaScript",
+      "url": "https://eloquentjavascript.net/",
+      "note": "безкоштовна книга Марейна Хавербеке"
+    },
+    {
+      "title": "freeCodeCamp: JavaScript Algorithms and Data Structures",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "courses/computer-architecture/lectures/01-vstup-do-kompiuternoi-skhemotekhniky-ta-ii.md",
+  "videos": [
+    {
+      "id": "O5nskjZ_GoI",
+      "lang": "англ., є субтитри",
+      "note": "від арифмометрів до ENIAC"
+    },
+    {
+      "id": "1GSjbWt0c9M",
+      "lang": "англ., є субтитри",
+      "note": "двійкова система, байти, ASCII та Unicode"
+    }
+  ],
+  "practice": [
+    "Переведіть свій рік народження у двійкову та шістнадцяткову системи; перевірте себе в калькуляторі ОС у режимі «Програміст».",
+    "Відкрийте «Диспетчер завдань» → «Продуктивність» і випишіть: модель процесора, кількість ядер, обсяг кешу L1/L2/L3, обсяг ОЗП. До якого рівня абстракції з лекції належить кожен параметр?",
+    "У [CircuitVerse](https://circuitverse.org/simulator) зберіть схему з двох перемикачів і лампи через елемент AND, потім замініть на OR. Запишіть таблицю істинності для кожного.",
+    "Знайдіть у [віртуальному музеї](https://www.icfcst.kiev.ua/MUSEUM/) історію МЕСМ і порівняйте її з ENIAC: рік, кількість ламп, швидкодія."
+  ],
+  "sources": [
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "url": "https://www.charlespetzold.com/code/",
+      "note": "Чарльз Петцольд — від азбуки Морзе до процесора, найкраща популярна книга з теми"
+    },
+    {
+      "title": "From Nand to Tetris",
+      "url": "https://www.nand2tetris.org/",
+      "note": "безкоштовний курс і симулятор: збираєте комп'ютер з елементів NAND (є в РНП)"
+    },
+    {
+      "title": "Computer architecture — огляд понять (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Computer_architecture",
+      "note": "з посиланнями на класичні підручники Паттерсона й Геннессі"
+    },
+    {
+      "title": "CircuitVerse",
+      "url": "https://circuitverse.org/simulator",
+      "note": "онлайн-симулятор логічних схем для практикуму"
+    },
+    {
+      "title": "МЕСМ — перша ЕОМ континентальної Європи",
+      "url": "https://uk.wikipedia.org/wiki/МЕСМ"
+    }
+  ]
+}

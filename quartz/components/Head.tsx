@@ -90,6 +90,7 @@ export default (() => {
         )}
 
         <link rel="icon" href={iconPath} />
+        <script src={joinSegments(baseDir, "static/rv/site.js")} defer></script>
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
@@ -97,6 +98,7 @@ export default (() => {
         {js
           .filter((resource) => resource.loadTime === "beforeDOMReady")
           .map((res) => JSResourceToScriptElement(res, true))}
+        <link rel="stylesheet" href={joinSegments(baseDir, "static/rv/site.css")} />
         {additionalHead.map((resource) => {
           if (typeof resource === "function") {
             return resource(fileData)

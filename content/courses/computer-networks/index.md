@@ -8,7 +8,11 @@ draft: false
 
 Моделі OSI та TCP/IP, адресація, маршрутизація й налаштування обладнання.
 
-## Лекції
+<!-- semesters -->
+
+## 1-й семестр
+
+### Лекції
 
 - [[courses/computer-networks/lectures/01-vstup-do-kompiuternykh-merezh|Лекція 1. Вступ до комп'ютерних мереж]]
 - [[courses/computer-networks/lectures/02-seredovyshche-peredachi-danykh|Лекція 2. Середовище передачі даних]]
@@ -22,6 +26,40 @@ draft: false
 - [[courses/computer-networks/lectures/10-transportnyi-riven-tcp-i-udp|Лекція 10. Транспортний рівень TCP і UDP]]
 - [[courses/computer-networks/lectures/11-ipv4-adresatsiia-ta-pidmerezhi|Лекція 11. IPv4-адресація та підмережі]]
 - [[courses/computer-networks/lectures/12-ipv6-adresatsiia|Лекція 12. IPv6-адресація]]
+
+### Завдання на парі
+
+- [[courses/computer-networks/classwork/01-analiz-merezhevoho-trafiku-u-wireshark|Завдання на парі 1. Аналіз мережевого трафіку у Wireshark]]
+- [[courses/computer-networks/classwork/02-merezha-kompiutera-zseredyny-zasobamy-windows|Завдання на парі 2. Мережа комп'ютера зсередини засобами Windows]]
+
+### Лабораторні роботи
+
+- [[courses/computer-networks/labs/01-doslidzhennia-kharakterystyk-seredovyshch-peredavannia-danykh|Лабораторна робота 1. Дослідження характеристик середовищ передавання даних]]
+- [[courses/computer-networks/labs/02-vyvchennia-merezhevoho-obladnannia-ioho-interfeisiv|Лабораторна робота 2. Вивчення мережевого обладнання та його інтерфейсів]]
+- [[courses/computer-networks/labs/03-pobudova-testuvannia-lokalnoi-merezhi-ethernet|Лабораторна робота 3. Побудова та тестування локальної мережі Ethernet]]
+- [[courses/computer-networks/labs/04-nalashtuvannia-vlan-trankovykh-iednan-komutatorakh|Лабораторна робота 4. Налаштування VLAN і транкових з'єднань на комутаторах]]
+- [[courses/computer-networks/labs/05-nalashtuvannia-protokolu-stp-ahrehatsii-kanaliv|Лабораторна робота 5. Налаштування протоколу STP та агрегації каналів]]
+- [[courses/computer-networks/labs/06-rozhortannia-nalashtuvannia-bezdrotovoi-tochky-dostupu|Лабораторна робота 6. Розгортання та налаштування бездротової точки доступу]]
+- [[courses/computer-networks/labs/07-doslidzhennia-vstanovlennia-rozryvannia-iednannia-tcp|Лабораторна робота 7. Дослідження встановлення й розривання з'єднання TCP]]
+- [[courses/computer-networks/labs/08-nalashtuvannia-adresatsii-ipv4-perevirka-zv-iaznosti-pidmerezh|Лабораторна робота 8. Налаштування адресації IPv4 та перевірка зв'язності підмереж]]
+- [[courses/computer-networks/labs/09-nalashtuvannia-podviinoho-steka-ipv4-ipv6|Лабораторна робота 9. Налаштування подвійного стека IPv4/IPv6]]
+
+### Практичні роботи
+
+- [[courses/computer-networks/practicals/01-klasyfikatsiia-merezh-pobudova-topolohii-seredovyshchi-cisco-packet|Практична робота 1. Класифікація мереж і побудова топології у середовищі Cisco Packet Tracer]]
+- [[courses/computer-networks/practicals/02-analiz-inkapsuliatsii-danykh-rivniamy-modelei-osi-tcp|Практична робота 2. Аналіз інкапсуляції даних за рівнями моделей OSI та TCP/IP]]
+- [[courses/computer-networks/practicals/03-rozrakhunok-parametriv-sehmenta-ethernet-obtysnennia-kabeliu-vyta|Практична робота 3. Розрахунок параметрів сегмента Ethernet та обтиснення кабелю «вита пара»]]
+- [[courses/computer-networks/practicals/04-planuvannia-rozpodil-virtualnykh-lokalnykh-merezh-pidpryiemstva|Практична робота 4. Планування та розподіл віртуальних локальних мереж підприємства]]
+- [[courses/computer-networks/practicals/05-nalashtuvannia-priorytezatsii-trafiku-qos-holosovykh-videopotokiv|Практична робота 5. Налаштування пріоритезації трафіку QoS для голосових і відеопотоків]]
+- [[courses/computer-networks/practicals/06-planuvannia-radiopokryttia-vybir-kanaliv-bezdrotovoi-merezhi|Практична робота 6. Планування радіопокриття та вибір каналів бездротової мережі]]
+- [[courses/computer-networks/practicals/07-analiz-zaholovkiv-ip-povidomlen-icmp-wireshark|Практична робота 7. Аналіз заголовків IP та повідомлень ICMP у Wireshark]]
+- [[courses/computer-networks/practicals/08-podil-merezhi-pidmerezhi-metodom-vlsm|Практична робота 8. Поділ мережі на підмережі методом VLSM]]
+- [[courses/computer-networks/practicals/09-planuvannia-adresnoho-prostoru-ipv6-orhanizatsii|Практична робота 9. Планування адресного простору IPv6 для організації]]
+
+## 2-й семестр
+
+### Лекції
+
 - [[courses/computer-networks/lectures/13-bazove-nalashtuvannia-marshrutyzatora-cisco|Лекція 13. Базове налаштування маршрутизатора Cisco IOS]]
 - [[courses/computer-networks/lectures/14-dhcp-nat-pat-ta-spysky-dostupu-acl|Лекція 14. DHCP, NAT-PAT та списки доступу ACL]]
 - [[courses/computer-networks/lectures/15-statychna-marshrutyzatsiia|Лекція 15. Статична маршрутизація]]
@@ -56,27 +94,8 @@ draft: false
 - [[courses/computer-networks/lectures/44-ekonomika-merezhi|Лекція 44. Економіка мережі]]
 - [[courses/computer-networks/lectures/45-proiektuvannia-merezhi-pidpryiemstva|Лекція 45. Проєктування мережі підприємства]]
 
-## Завдання на парі
+### Лабораторні роботи
 
-- [[courses/computer-networks/classwork/01-analiz-merezhevoho-trafiku-u-wireshark|Завдання на парі 1. Аналіз мережевого трафіку у Wireshark]]
-- [[courses/computer-networks/classwork/02-merezha-kompiutera-zseredyny-zasobamy-windows|Завдання на парі 2. Мережа комп'ютера зсередини засобами Windows]]
-
-
-
-
-
-
-## Лабораторні роботи
-
-- [[courses/computer-networks/labs/01-doslidzhennia-kharakterystyk-seredovyshch-peredavannia-danykh|Лабораторна робота 1. Дослідження характеристик середовищ передавання даних]]
-- [[courses/computer-networks/labs/02-vyvchennia-merezhevoho-obladnannia-ioho-interfeisiv|Лабораторна робота 2. Вивчення мережевого обладнання та його інтерфейсів]]
-- [[courses/computer-networks/labs/03-pobudova-testuvannia-lokalnoi-merezhi-ethernet|Лабораторна робота 3. Побудова та тестування локальної мережі Ethernet]]
-- [[courses/computer-networks/labs/04-nalashtuvannia-vlan-trankovykh-iednan-komutatorakh|Лабораторна робота 4. Налаштування VLAN і транкових з'єднань на комутаторах]]
-- [[courses/computer-networks/labs/05-nalashtuvannia-protokolu-stp-ahrehatsii-kanaliv|Лабораторна робота 5. Налаштування протоколу STP та агрегації каналів]]
-- [[courses/computer-networks/labs/06-rozhortannia-nalashtuvannia-bezdrotovoi-tochky-dostupu|Лабораторна робота 6. Розгортання та налаштування бездротової точки доступу]]
-- [[courses/computer-networks/labs/07-doslidzhennia-vstanovlennia-rozryvannia-iednannia-tcp|Лабораторна робота 7. Дослідження встановлення й розривання з'єднання TCP]]
-- [[courses/computer-networks/labs/08-nalashtuvannia-adresatsii-ipv4-perevirka-zv-iaznosti-pidmerezh|Лабораторна робота 8. Налаштування адресації IPv4 та перевірка зв'язності підмереж]]
-- [[courses/computer-networks/labs/09-nalashtuvannia-podviinoho-steka-ipv4-ipv6|Лабораторна робота 9. Налаштування подвійного стека IPv4/IPv6]]
 - [[courses/computer-networks/labs/10-nalashtuvannia-interfeisiv-marshrutyzatora-bazovoi-bezpeky-prystroiu|Лабораторна робота 10. Налаштування інтерфейсів маршрутизатора та базової безпеки пристрою]]
 - [[courses/computer-networks/labs/11-rozhortannia-sluzhby-dhcp-transliatsii-adres-nat-pat|Лабораторна робота 11. Розгортання служби DHCP та трансляції адрес NAT/PAT]]
 - [[courses/computer-networks/labs/12-nalashtuvannia-statychnykh-marshrutiv-marshrutu-zamovchuvanniam|Лабораторна робота 12. Налаштування статичних маршрутів і маршруту за замовчуванням]]
@@ -97,17 +116,8 @@ draft: false
 - [[courses/computer-networks/labs/27-zakhyshchenyi-kanal-filiiamy-ipsec-site-to-site|Лабораторна робота 27. Захищений канал між філіями: IPsec site-to-site на маршрутизаторах]]
 - [[courses/computer-networks/labs/28-kompleksnyi-proiekt-merezha-koledzhu-packet-tracer|Лабораторна робота 28. Комплексний проєкт: мережа коледжу в Packet Tracer]]
 
-## Практичні роботи
+### Практичні роботи
 
-- [[courses/computer-networks/practicals/01-klasyfikatsiia-merezh-pobudova-topolohii-seredovyshchi-cisco-packet|Практична робота 1. Класифікація мереж і побудова топології у середовищі Cisco Packet Tracer]]
-- [[courses/computer-networks/practicals/02-analiz-inkapsuliatsii-danykh-rivniamy-modelei-osi-tcp|Практична робота 2. Аналіз інкапсуляції даних за рівнями моделей OSI та TCP/IP]]
-- [[courses/computer-networks/practicals/03-rozrakhunok-parametriv-sehmenta-ethernet-obtysnennia-kabeliu-vyta|Практична робота 3. Розрахунок параметрів сегмента Ethernet та обтиснення кабелю «вита пара»]]
-- [[courses/computer-networks/practicals/04-planuvannia-rozpodil-virtualnykh-lokalnykh-merezh-pidpryiemstva|Практична робота 4. Планування та розподіл віртуальних локальних мереж підприємства]]
-- [[courses/computer-networks/practicals/05-nalashtuvannia-priorytezatsii-trafiku-qos-holosovykh-videopotokiv|Практична робота 5. Налаштування пріоритезації трафіку QoS для голосових і відеопотоків]]
-- [[courses/computer-networks/practicals/06-planuvannia-radiopokryttia-vybir-kanaliv-bezdrotovoi-merezhi|Практична робота 6. Планування радіопокриття та вибір каналів бездротової мережі]]
-- [[courses/computer-networks/practicals/07-analiz-zaholovkiv-ip-povidomlen-icmp-wireshark|Практична робота 7. Аналіз заголовків IP та повідомлень ICMP у Wireshark]]
-- [[courses/computer-networks/practicals/08-podil-merezhi-pidmerezhi-metodom-vlsm|Практична робота 8. Поділ мережі на підмережі методом VLSM]]
-- [[courses/computer-networks/practicals/09-planuvannia-adresnoho-prostoru-ipv6-orhanizatsii|Практична робота 9. Планування адресного простору IPv6 для організації]]
 - [[courses/computer-networks/practicals/10-pochatkove-nalashtuvannia-marshrutyzatora-zberezhennia-konfihuratsii|Практична робота 10. Початкове налаштування маршрутизатора та збереження конфігурації]]
 - [[courses/computer-networks/practicals/11-skladannia-perevirka-spyskiv-kontroliu-dostupu|Практична робота 11. Складання та перевірка списків контролю доступу]]
 - [[courses/computer-networks/practicals/12-nalashtuvannia-perevirka-odnozonnoho-ospf|Практична робота 12. Налаштування та перевірка однозонного OSPF]]
@@ -117,6 +127,10 @@ draft: false
 - [[courses/computer-networks/practicals/16-balansuvannia-navantazhennia-kilkoma-serveramy-zastosunku|Практична робота 16. Балансування навантаження між кількома серверами застосунку]]
 - [[courses/computer-networks/practicals/17-planuvannia-rolei-sluzhb-servera-merezhi-pidpryiemstva|Практична робота 17. Планування ролей і служб сервера для мережі підприємства]]
 - [[courses/computer-networks/practicals/18-planuvannia-struktury-sluzhby-katalohiv-orhanizatsii|Практична робота 18. Планування структури служби каталогів організації]]
+
+### Навчальна практика
+
+- [[courses/computer-networks-practice|Навчальна практика з комп'ютерних мереж]]
 
 ## Глосарій
 

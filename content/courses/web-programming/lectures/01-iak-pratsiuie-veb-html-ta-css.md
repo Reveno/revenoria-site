@@ -4,6 +4,7 @@ date: 2026-08-10
 tags:
   - веб-програмування
 draft: false
+semester: 7
 ---
 # Як працює веб, HTML та CSS
 
@@ -499,6 +500,39 @@ Mobile-first – це підхід, коли базові стилі споча�
 > - Чим Flexbox відрізняється від Grid – коли обрати один, а коли інший?
 > - Чим `position: sticky` відрізняється від `fixed`, якщо обидва «щось там прилипають»?
 > - Чому `rem` зазвичай передбачуваніший за `em` при вкладених елементах?
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/guvsH5OFizE" title="The World Wide Web: Crash Course Computer Science #30" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>The World Wide Web: Crash Course Computer Science #30</b> · CrashCourse · англ., є субтитри — гіпертекст, URL, HTML і браузери · <a href="https://www.youtube.com/watch?v=guvsH5OFizE">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/OEV8gMkCHXQ" title="CSS in 100 Seconds" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>CSS in 100 Seconds</b> · Fireship · англ. — CSS за 100 секунд · <a href="https://www.youtube.com/watch?v=OEV8gMkCHXQ">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Відкрийте DevTools (F12) → вкладка Network, перезавантажте будь-який сайт. Знайдіть перший запит: метод, статус-код, заголовки `Content-Type` і `Cache-Control`.
+> 2. Виконайте `nslookup okkt.od.ua` і `nslookup -type=MX gmail.com`. Поясніть, що означає кожен рядок відповіді.
+> 3. Зверстайте в [[pisochnytsia|пісочниці]] картку студента з фото, іменем і списком навичок — тільки семантичні теги (`article`, `header`, `ul`). Потім додайте Flexbox і зробіть її адаптивною.
+> 4. Пройдіть [Flexbox Froggy](https://flexboxfroggy.com/#uk) і [Grid Garden](https://cssgridgarden.com/#uk) — обидві гри мають українську версію.
+> 5. Перевірте свою сторінку в [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) (DevTools → Lighthouse) на доступність і виправте два зауваження.
+
+> [!sources] Джерела й що почитати далі
+> - [MDN: HTML](https://developer.mozilla.org/uk/docs/Web/HTML) — головний довідник, частково українською
+> - [MDN: CSS](https://developer.mozilla.org/uk/docs/Web/CSS)
+> - [freeCodeCamp: Responsive Web Design](https://www.freecodecamp.org/learn/2022/responsive-web-design/) — курс з РНП
+> - [web.dev Learn CSS](https://web.dev/learn/css) — курс від команди Chrome
+> - [Flexbox Froggy](https://flexboxfroggy.com/#uk)
+> - [CSS Grid Garden](https://cssgridgarden.com/#uk)
+
+<!-- /rv:extra -->
 
 ## Далі
 → [[courses/web-programming/lectures/02-javascript-es2024|Лекція 2. JavaScript ES2024+]]

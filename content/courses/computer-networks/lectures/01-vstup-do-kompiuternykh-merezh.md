@@ -4,6 +4,7 @@ date: 2026-08-13
 tags:
   - ксм
 draft: false
+semester: 5
 ---
 # Вступ до комп'ютерних мереж
 
@@ -185,6 +186,36 @@ graph TD
 > 4. Що станеться з мережею топології "зірка", якщо вийде з ладу центральний комутатор? А з мережею топології "кільце", якщо обірветься один кабель без резервного другого кільця?
 > 5. Поясніть різницю між пропускною здатністю й затримкою на прикладі супутникового інтернету.
 > 6. Наведіть один конкретний приклад того, як тренд IoT змінює підхід до сегментації мережі порівняно з мережею без розумних пристроїв.
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/3QhU9jd03a0" title="Computer Networks: Crash Course Computer Science #28" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Computer Networks: Crash Course Computer Science #28</b> · CrashCourse · англ., є субтитри — LAN, MAC-адреси, комутація · <a href="https://www.youtube.com/watch?v=3QhU9jd03a0">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/AEaKrq3SpW8" title="The Internet: Crash Course Computer Science #29" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>The Internet: Crash Course Computer Science #29</b> · CrashCourse · англ., є субтитри — як пакети мандрують інтернетом · <a href="https://www.youtube.com/watch?v=AEaKrq3SpW8">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Виконайте `ipconfig /all` (Windows) або `ip a` (Linux). Випишіть IP-адресу, маску, шлюз, DNS і MAC-адресу свого адаптера.
+> 2. Виконайте `tracert google.com` / `traceroute google.com`. Скільки переходів (hops) до сервера? Які з них належать вашому провайдеру?
+> 3. Встановіть [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer), зберіть топологію «зірка» з комутатора й трьох ПК та перевірте зв'язок командою `ping`.
+> 4. Подивіться на [карту підводних кабелів](https://www.submarinecablemap.com/): якими кабелями інтернет-трафік з Одеси може дістатися до Америки?
+
+> [!sources] Джерела й що почитати далі
+> - [Cisco Networking Academy — Introduction to Networks](https://www.netacad.com/) — курс CCNA з РНП, безкоштовно
+> - [Computer Networking: A Top-Down Approach (Kurose, Ross)](https://gaia.cs.umass.edu/kurose_ross/) — основний університетський підручник, на сайті — інтерактивні вправи
+> - [Submarine Cable Map](https://www.submarinecablemap.com/)
+> - [Wireshark](https://www.wireshark.org/) — аналізатор трафіку для наступних занять
+
+<!-- /rv:extra -->
 
 ## Далі
 → [[courses/computer-networks/lectures/02-seredovyshche-peredachi-danykh|Лекція 2. Середовище передачі даних]]

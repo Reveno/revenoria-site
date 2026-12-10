@@ -4,6 +4,7 @@ date: 2026-09-01
 tags:
   - операційні-системи
 draft: false
+semester: 5
 ---
 # Вступ до операційних систем
 
@@ -423,6 +424,31 @@ graph TD
 > 5. macOS та iOS побудовані на спільній основі Darwin. Назвіть щонайменше три причини, чому вони так по-різному поводяться.
 > 6. Поясніть своїми словами, чому консоль із формально слабким залізом здатна показувати картинку рівня значно дорожчого ПК.
 > 7. У чому принципова різниця між віртуальною машиною та контейнером і за що саме доводиться платити, обираючи контейнер?
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/26QPDBe-NB8" title="Operating Systems: Crash Course Computer Science #18" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Operating Systems: Crash Course Computer Science #18</b> · CrashCourse · англ., є субтитри — від пакетної обробки до багатозадачності · <a href="https://www.youtube.com/watch?v=26QPDBe-NB8">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Запустіть Linux без встановлення в браузері — [JSLinux](https://bellard.org/jslinux/) — і виконайте `uname -a`, `cat /proc/cpuinfo`, `ps aux`.
+> 2. У Windows відкрийте «Диспетчер завдань» → «Подробиці»: знайдіть процеси `System` та `explorer.exe`. Чим вони відрізняються з погляду режиму ядра й режиму користувача?
+> 3. Виконайте `strace -c ls` у Linux (або WSL) і подивіться, скільки системних викликів робить навіть найпростіша команда.
+> 4. Заповніть таблицю: Linux, Windows, macOS, Android — тип ядра, рік появи, ліцензія, де використовується.
+
+> [!sources] Джерела й що почитати далі
+> - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — безкоштовний підручник — найкращий старт
+> - [Linux Journey](https://linuxjourney.com/) — інтерактивний курс з Linux
+> - [Operating Systems and You: Becoming a Power User (Google)](https://www.coursera.org/learn/os-power-user) — курс з РНП
+> - [JSLinux](https://bellard.org/jslinux/)
+
+<!-- /rv:extra -->
 
 ## Далі
 

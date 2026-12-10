@@ -1,0 +1,36 @@
+{
+  "file": "courses/neural-networks/lectures/07-alhorytm-zvorotnoho-poshyrennia-pomylky.md",
+  "videos": [
+    {
+      "id": "Ilg3gGewQ5U",
+      "lang": "англ., є субтитри",
+      "note": "інтуїція зворотного поширення"
+    },
+    {
+      "id": "aircAruvnKk",
+      "lang": "англ., є субтитри",
+      "note": "повторення: як влаштована мережа"
+    }
+  ],
+  "practice": [
+    "Повторіть розрахунок з розділу «Приклад на простій мережі» вручну, а потім перевірте себе кодом на NumPy у [Colab](https://colab.research.google.com/).",
+    "Подивіться перше відео курсу [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) (micrograd) і реалізуйте автоматичне диференціювання для `+` та `*`.",
+    "Перевірте свій градієнт чисельно: (f(w + ε) − f(w − ε)) / 2ε при ε = 1e-5 — і порівняйте з аналітичним."
+  ],
+  "sources": [
+    {
+      "title": "Neural Networks and Deep Learning, розд. 2",
+      "url": "http://neuralnetworksanddeeplearning.com/chap2.html",
+      "note": "як працює backpropagation"
+    },
+    {
+      "title": "Calculus on Computational Graphs: Backpropagation",
+      "url": "https://colah.github.io/posts/2015-08-Backprop/",
+      "note": "Кріс Ола, наочні графи обчислень"
+    },
+    {
+      "title": "Neural Networks: Zero to Hero",
+      "url": "https://karpathy.ai/zero-to-hero.html"
+    }
+  ]
+}

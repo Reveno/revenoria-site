@@ -62,3 +62,10 @@ draft: false
 - [[courses/web-programming/glossary/orm|ORM]]
 - [[courses/web-programming/glossary/promise|Promise]]
 - [[courses/web-programming/glossary/rest|REST]]
+
+## Пов'язане
+
+- [[courses/web-programming-coursework|Курсова робота з Web-програмування]] (3 курс, 2-й семестр, ОКС)
+- [[courses/web-programming/shpargalky|Шпаргалки: HTML, CSS, JavaScript]] — теги, селектори, Flexbox, Grid, DOM, Emmet
+- [[pisochnytsia|Пісочниця коду]] — редактор для практичних і приклади з лекцій
+- [[resursy|Ресурси й заглушки]] — логотип коледжу, картинки, тексти й безкоштовні CSS-бібліотеки

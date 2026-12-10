@@ -4,6 +4,7 @@ date: 2026-08-12
 tags:
   - веб-програмування
 draft: false
+semester: 7
 ---
 # Node.js та Express.js – основи
 

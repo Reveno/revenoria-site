@@ -4,6 +4,7 @@ date: 2026-11-02
 tags:
   - ксм
 draft: false
+semester: 5
 ---
 # Аналіз заголовків IP та повідомлень ICMP у Wireshark
 

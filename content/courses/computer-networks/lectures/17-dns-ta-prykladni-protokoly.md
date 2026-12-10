@@ -4,6 +4,7 @@ date: 2026-08-13
 tags:
   - ксм
 draft: false
+semester: 6
 ---
 # DNS та прикладні протоколи: HTTP/3, TLS, QUIC, електронна пошта
 

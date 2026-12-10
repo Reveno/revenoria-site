@@ -5,6 +5,7 @@ tags:
   - завдання-на-парі
   - ксм
 draft: false
+semester: 5
 ---
 # Аналіз мережевого трафіку у Wireshark
 

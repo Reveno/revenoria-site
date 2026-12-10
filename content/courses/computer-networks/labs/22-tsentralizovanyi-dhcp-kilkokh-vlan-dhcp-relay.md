@@ -4,6 +4,7 @@ date: 2026-11-03
 tags:
   - ксм
 draft: false
+semester: 6
 ---
 # Централізований DHCP для кількох VLAN (DHCP relay)
 

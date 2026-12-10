@@ -1,0 +1,51 @@
+{
+  "file": "courses/web-programming/lectures/01-iak-pratsiuie-veb-html-ta-css.md",
+  "videos": [
+    {
+      "id": "guvsH5OFizE",
+      "lang": "англ., є субтитри",
+      "note": "гіпертекст, URL, HTML і браузери"
+    },
+    {
+      "id": "OEV8gMkCHXQ",
+      "lang": "англ.",
+      "note": "CSS за 100 секунд"
+    }
+  ],
+  "practice": [
+    "Відкрийте DevTools (F12) → вкладка Network, перезавантажте будь-який сайт. Знайдіть перший запит: метод, статус-код, заголовки `Content-Type` і `Cache-Control`.",
+    "Виконайте `nslookup okkt.od.ua` і `nslookup -type=MX gmail.com`. Поясніть, що означає кожен рядок відповіді.",
+    "Зверстайте в [[pisochnytsia|пісочниці]] картку студента з фото, іменем і списком навичок — тільки семантичні теги (`article`, `header`, `ul`). Потім додайте Flexbox і зробіть її адаптивною.",
+    "Пройдіть [Flexbox Froggy](https://flexboxfroggy.com/#uk) і [Grid Garden](https://cssgridgarden.com/#uk) — обидві гри мають українську версію.",
+    "Перевірте свою сторінку в [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) (DevTools → Lighthouse) на доступність і виправте два зауваження."
+  ],
+  "sources": [
+    {
+      "title": "MDN: HTML",
+      "url": "https://developer.mozilla.org/uk/docs/Web/HTML",
+      "note": "головний довідник, частково українською"
+    },
+    {
+      "title": "MDN: CSS",
+      "url": "https://developer.mozilla.org/uk/docs/Web/CSS"
+    },
+    {
+      "title": "freeCodeCamp: Responsive Web Design",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "note": "курс з РНП"
+    },
+    {
+      "title": "web.dev Learn CSS",
+      "url": "https://web.dev/learn/css",
+      "note": "курс від команди Chrome"
+    },
+    {
+      "title": "Flexbox Froggy",
+      "url": "https://flexboxfroggy.com/#uk"
+    },
+    {
+      "title": "CSS Grid Garden",
+      "url": "https://cssgridgarden.com/#uk"
+    }
+  ]
+}

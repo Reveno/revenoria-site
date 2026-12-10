@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Сучасний підручник з JavaScript",
+    "author": "Ілля Кантор та перекладачі",
+    "lang": "uk",
+    "subjects": ["web"],
+    "about": "Від основ мови до DOM, подій і мережевих запитів. Повний переклад українською.",
+    "url": "https://uk.javascript.info/",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "Pro Git",
+    "author": "Скотт Чакон, Бен Страуб",
+    "lang": "uk",
+    "subjects": ["git", "web"],
+    "about": "Усе про Git: коміти, гілки, злиття, робота з GitHub. Українське видання.",
+    "url": "https://git-scm.com/book/uk/v2",
+    "license": "CC BY-NC-SA 3.0"
+  },
+  {
+    "title": "MDN: Вивчення веброзробки",
+    "author": "Mozilla",
+    "lang": "uk",
+    "subjects": ["web"],
+    "about": "Покрокові уроки з HTML, CSS і JavaScript від авторів головної довідки вебу.",
+    "url": "https://developer.mozilla.org/uk/docs/Learn_web_development",
+    "license": "CC BY-SA 2.5"
+  },
+  {
+    "title": "Learn Git Branching",
+    "author": "Інтерактивний тренажер",
+    "lang": "uk",
+    "subjects": ["git"],
+    "about": "Гілки Git у вигляді гри: команди одразу малюються на схемі.",
+    "url": "https://learngitbranching.js.org/?locale=uk",
+    "license": "безкоштовно",
+    "kind": "course"
+  },
+  {
+    "title": "Prometheus",
+    "author": "Українська платформа онлайн-курсів",
+    "lang": "uk",
+    "subjects": ["general", "python"],
+    "about": "Безкоштовні курси українських університетів, зокрема з програмування та ІТ.",
+    "url": "https://prometheus.org.ua/",
+    "license": "безкоштовно",
+    "kind": "course"
+  },
+  {
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "lang": "en",
+    "subjects": ["web"],
+    "about": "Класичний підручник з JavaScript: мова, браузер і Node.js. 4-те видання.",
+    "url": "https://eloquentjavascript.net/",
+    "pdf": "https://eloquentjavascript.net/Eloquent_JavaScript.pdf",
+    "license": "CC BY-NC 3.0"
+  },
+  {
+    "title": "Full Stack Open",
+    "author": "Гельсінський університет",
+    "lang": "en",
+    "subjects": ["web"],
+    "about": "React, Node.js, бази даних і тестування — повний курс сучасної веброзробки.",
+    "url": "https://fullstackopen.com/en/",
+    "license": "CC BY-NC-SA 3.0",
+    "kind": "course"
+  },
+  {
+    "title": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi та Andrea Arpaci-Dusseau",
+    "lang": "en",
+    "subjects": ["os"],
+    "about": "Процеси, пам'ять, паралельність і файлові системи простою мовою. PDF по розділах.",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "The Linux Command Line",
+    "author": "William Shotts",
+    "lang": "en",
+    "subjects": ["os"],
+    "about": "Робота в терміналі Linux від перших команд до скриптів Bash.",
+    "url": "https://linuxcommand.org/tlcl.php",
+    "pdf": "https://sourceforge.net/projects/linuxcommand/files/TLCL/25.12/TLCL-25.12A.pdf/download",
+    "license": "CC BY-NC-ND"
+  },
+  {
+    "title": "Computer Networks: A Systems Approach",
+    "author": "Larry Peterson, Bruce Davie",
+    "lang": "en",
+    "subjects": ["net"],
+    "about": "Як побудовані мережі: від каналів зв'язку до маршрутизації та застосунків.",
+    "url": "https://book.systemsapproach.org/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "title": "Computer Networking: Principles, Protocols and Practice",
+    "author": "Olivier Bonaventure",
+    "lang": "en",
+    "subjects": ["net"],
+    "about": "Протоколи TCP/IP, маршрутизація та практичні вправи.",
+    "url": "https://www.computer-networking.info/",
+    "pdf": "https://www.computer-networking.info/_downloads/d2fa2bcdefb52011ae73bffe908ba250/CNP3-2021.pdf",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "Dive into Systems",
+    "author": "Matthews, Newhall, Webb",
+    "lang": "en",
+    "subjects": ["arch", "os"],
+    "about": "Як комп'ютер виконує програму: двійкові числа, C, асемблер, кеш і паралельність.",
+    "url": "https://diveintosystems.org/",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "title": "Dive into Deep Learning",
+    "author": "Aston Zhang та ін.",
+    "lang": "en",
+    "subjects": ["nn", "python"],
+    "about": "Глибоке навчання з кодом на Python, який можна запускати в Colab.",
+    "url": "https://d2l.ai/",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "title": "Neural Networks and Deep Learning",
+    "author": "Michael Nielsen",
+    "lang": "en",
+    "subjects": ["nn"],
+    "about": "Як навчається нейромережа: зворотне поширення помилки крок за кроком.",
+    "url": "http://neuralnetworksanddeeplearning.com/",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "Deep Learning",
+    "author": "Goodfellow, Bengio, Courville",
+    "lang": "en",
+    "subjects": ["nn"],
+    "about": "Фундаментальний підручник з математикою глибокого навчання.",
+    "url": "https://www.deeplearningbook.org/",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "Think Python",
+    "author": "Allen B. Downey",
+    "lang": "en",
+    "subjects": ["python"],
+    "about": "Python для початківців: кожен розділ — інтерактивний блокнот. 3-тє видання.",
+    "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
+    "license": "CC BY-NC-SA 4.0"
+  }
+]

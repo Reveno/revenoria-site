@@ -5,6 +5,7 @@ tags:
   - ксм
   - у-роботі
 draft: false
+semester: 6
 ---
 # Віддалений доступ: SSH, RDP, VPN-доступ, принципи Zero Trust
 

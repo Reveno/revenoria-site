@@ -4,6 +4,7 @@ date: 2026-11-03
 tags:
   - ксм
 draft: false
+semester: 6
 ---
 # Захищений канал між філіями: IPsec site-to-site на маршрутизаторах
 

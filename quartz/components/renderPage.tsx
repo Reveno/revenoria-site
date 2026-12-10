@@ -14,6 +14,7 @@ import { GlobalConfiguration } from "../cfg"
 import { i18n } from "../i18n"
 import { styleText } from "util"
 import { resolveFrame } from "./frames"
+import { TopBar, TitleBlock, THEME_BOOT, bandFor } from "./SiteChrome"
 import type { TreeTransform } from "../plugins/types"
 import type { BuildCtx } from "../util/ctx"
 
@@ -346,8 +347,24 @@ export function renderPage(
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
-      <body data-slug={slug} data-basepath={basePath}>
+      <body
+        data-slug={slug}
+        data-basepath={basePath}
+        data-rv-band={
+          bandFor(slug, String(componentData.fileData.frontmatter?.title ?? ""), componentData.allFiles)
+            .sameAsPage
+            ? "same"
+            : "course"
+        }
+      >
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
         {frame.css && <style dangerouslySetInnerHTML={{ __html: frame.css }} />}
+        <TopBar
+          slug={slug}
+          basePath={basePath}
+          title={String(componentData.fileData.frontmatter?.title ?? "")}
+          files={componentData.allFiles}
+        />
         <div id="quartz-root" class="page" data-frame={frame.name}>
           <Body {...componentData}>
             {[
@@ -365,6 +382,11 @@ export function renderPage(
             ]}
           </Body>
         </div>
+        <TitleBlock
+          slug={slug}
+          basePath={basePath}
+          title={String(componentData.fileData.frontmatter?.title ?? "")}
+        />
       </body>
       {pageResources.js
         .filter((resource) => resource.loadTime === "afterDOMReady")

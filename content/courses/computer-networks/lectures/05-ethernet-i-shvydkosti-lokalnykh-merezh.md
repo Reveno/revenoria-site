@@ -4,6 +4,7 @@ date: 2026-08-13
 tags:
   - ксм
 draft: false
+semester: 5
 ---
 # Ethernet і швидкості локальних мереж
 

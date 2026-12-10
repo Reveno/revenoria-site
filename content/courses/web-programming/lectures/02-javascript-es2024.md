@@ -4,6 +4,7 @@ date: 2026-08-11
 tags:
   - веб-програмування
 draft: false
+semester: 7
 ---
 # JavaScript ES2024+
 
@@ -325,6 +326,31 @@ try {
 > - У чому різниця між `??` і `||`?
 > - Чим іменований експорт відрізняється від `export default`?
 > - Які помилки НЕ перехопить `try`/`catch`?
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/DHjqpvDnNGE" title="JavaScript in 100 Seconds" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>JavaScript in 100 Seconds</b> · Fireship · англ. — JavaScript за 100 секунд · <a href="https://www.youtube.com/watch?v=DHjqpvDnNGE">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Кожен приклад коду в цій лекції можна запустити кнопкою «Спробувати тут» під ним — змініть значення й подивіться на результат у консолі.
+> 2. Напишіть функцію `average(marks)`, що повертає середній бал масиву оцінок, використовуючи `reduce`. Перевірте на порожньому масиві — що повернеться і як це виправити?
+> 3. Розв'яжіть 5 задач рівня 8 kyu на [Codewars](https://www.codewars.com/?language=javascript).
+> 4. Прочитайте розділ «Основи JavaScript» на [uk.javascript.info](https://uk.javascript.info/first-steps) і виконайте завдання в кінці кожної статті.
+
+> [!sources] Джерела й що почитати далі
+> - [Сучасний підручник з JavaScript](https://uk.javascript.info/) — українською, найповніший безкоштовний ресурс
+> - [MDN: JavaScript](https://developer.mozilla.org/uk/docs/Web/JavaScript)
+> - [Eloquent JavaScript](https://eloquentjavascript.net/) — безкоштовна книга Марейна Хавербеке
+> - [freeCodeCamp: JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/)
+
+<!-- /rv:extra -->
 
 ## Назад
 ← [[courses/web-programming/lectures/01-iak-pratsiuie-veb-html-ta-css|Лекція 1. Як працює веб, HTML та CSS]]

@@ -4,6 +4,7 @@ date: 2026-11-03
 tags:
   - веб-програмування
 draft: false
+semester: 7
 ---
 # Продуктивність вебсторінок: Lighthouse та Core Web Vitals
 

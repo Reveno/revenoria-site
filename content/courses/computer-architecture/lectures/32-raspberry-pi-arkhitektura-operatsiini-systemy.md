@@ -4,6 +4,7 @@ date: 2026-09-15
 tags:
   - ксак
 draft: false
+semester: 4
 ---
 # Raspberry Pi: архітектура, операційні системи та застосування
 

@@ -4,6 +4,7 @@ date: 2026-09-01
 tags:
   - нейронні-мережі
 draft: false
+semester: 7
 ---
 # Оптимізація та градієнтний спуск
 
@@ -111,6 +112,30 @@ W_new = W_old - η \* ∇L
     - Недоліки: Потребує налаштування ще одного гіперпараметра – розміру міні-батча.
 
 На практиці майже завжди використовується міні-пакетний градієентний спуск. Коли говорять "стохастичний градієнтний спуск" (SGD) у контексті сучасних фреймворків, найчастіше мають на увазі саме міні-пакетну версію.
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/IHZwWFHWa-w" title="Gradient descent, how neural networks learn | Deep Learning Chapter 2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Gradient descent, how neural networks learn | Deep Learning Chapter 2</b> · 3Blue1Brown · англ., є субтитри — візуальне пояснення градієнтного спуску · <a href="https://www.youtube.com/watch?v=IHZwWFHWa-w">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Пограйтеся з [TensorFlow Playground](https://playground.tensorflow.org/): поставте швидкість навчання 3, потім 0.001. Опишіть, що відбувається з кривою втрат у кожному випадку.
+> 2. У [Google Colab](https://colab.research.google.com/) реалізуйте градієнтний спуск для функції f(x) = (x − 3)² з кроком 0.1, стартуючи з x = 10. За скільки ітерацій |x − 3| < 0.001?
+> 3. Порівняйте SGD, Momentum та Adam на тій самій задачі в Keras (`optimizer=`) і побудуйте графік втрат за епохами.
+
+> [!sources] Джерела й що почитати далі
+> - [Neural Networks and Deep Learning, розд. 1](http://neuralnetworksanddeeplearning.com/chap1.html) — безкоштовна книга Майкла Нільсена
+> - [An overview of gradient descent optimization algorithms](https://www.ruder.io/optimizing-gradient-descent/) — Себастьян Рудер — огляд SGD, Momentum, Adam
+> - [TensorFlow Playground](https://playground.tensorflow.org/)
+> - [Dive into Deep Learning: Optimization](https://d2l.ai/chapter_optimization/index.html)
+
+<!-- /rv:extra -->
 
 ## Питання для самоконтролю
 

@@ -5,6 +5,7 @@ tags:
   - ксм
   - у-роботі
 draft: false
+semester: 6
 ---
 # Автоматизація адміністрування: PowerShell, Ansible, Python
 

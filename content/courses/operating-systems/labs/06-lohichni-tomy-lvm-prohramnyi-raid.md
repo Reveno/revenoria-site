@@ -4,6 +4,7 @@ date: 2026-11-03
 tags:
   - операційні-системи
 draft: false
+semester: 5
 ---
 # Логічні томи LVM і програмний RAID
 

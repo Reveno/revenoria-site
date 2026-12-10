@@ -4,6 +4,7 @@ date: 2026-09-01
 tags:
   - нейронні-мережі
 draft: false
+semester: 7
 ---
 # Налаштування та тестування робочого середовища Google Colaboratory
 

@@ -4,6 +4,7 @@ date: 2026-09-01
 tags:
   - нейронні-мережі
 draft: false
+semester: 7
 ---
 # Алгоритм зворотного поширення помилки
 
@@ -137,6 +138,34 @@ Backpropagation автоматизує цей процес для всієї м�
   - ∂z₁/∂w₁ = x
 
 Як бачимо, для обчислення градієнта ∂L/∂w₁ ми використали проміжні результати (∂L/∂ŷ, ∂ŷ/∂z₂) та параметри (w₂) з наступних шарів. Саме так і працює зворотне поширення – воно ефективно перевикористовує вже обчислені градієнти, щоб уникнути повторної роботи.
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/Ilg3gGewQ5U" title="Backpropagation, intuitively | Deep Learning Chapter 3" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Backpropagation, intuitively | Deep Learning Chapter 3</b> · 3Blue1Brown · англ., є субтитри — інтуїція зворотного поширення · <a href="https://www.youtube.com/watch?v=Ilg3gGewQ5U">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/aircAruvnKk" title="But what is a neural network? | Deep learning chapter 1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>But what is a neural network? | Deep learning chapter 1</b> · 3Blue1Brown · англ., є субтитри — повторення: як влаштована мережа · <a href="https://www.youtube.com/watch?v=aircAruvnKk">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Повторіть розрахунок з розділу «Приклад на простій мережі» вручну, а потім перевірте себе кодом на NumPy у [Colab](https://colab.research.google.com/).
+> 2. Подивіться перше відео курсу [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) (micrograd) і реалізуйте автоматичне диференціювання для `+` та `*`.
+> 3. Перевірте свій градієнт чисельно: (f(w + ε) − f(w − ε)) / 2ε при ε = 1e-5 — і порівняйте з аналітичним.
+
+> [!sources] Джерела й що почитати далі
+> - [Neural Networks and Deep Learning, розд. 2](http://neuralnetworksanddeeplearning.com/chap2.html) — як працює backpropagation
+> - [Calculus on Computational Graphs: Backpropagation](https://colah.github.io/posts/2015-08-Backprop/) — Кріс Ола, наочні графи обчислень
+> - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)
+
+<!-- /rv:extra -->
 
 ## Питання для самоконтролю
 

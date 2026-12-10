@@ -4,6 +4,7 @@ date: 2026-09-15
 tags:
   - ксак
 draft: false
+semester: 3
 ---
 # Архітектури RISC та CISC: порівняння та застосування
 

@@ -1,0 +1,42 @@
+{
+  "file": "courses/computer-networks/lectures/01-vstup-do-kompiuternykh-merezh.md",
+  "videos": [
+    {
+      "id": "3QhU9jd03a0",
+      "lang": "англ., є субтитри",
+      "note": "LAN, MAC-адреси, комутація"
+    },
+    {
+      "id": "AEaKrq3SpW8",
+      "lang": "англ., є субтитри",
+      "note": "як пакети мандрують інтернетом"
+    }
+  ],
+  "practice": [
+    "Виконайте `ipconfig /all` (Windows) або `ip a` (Linux). Випишіть IP-адресу, маску, шлюз, DNS і MAC-адресу свого адаптера.",
+    "Виконайте `tracert google.com` / `traceroute google.com`. Скільки переходів (hops) до сервера? Які з них належать вашому провайдеру?",
+    "Встановіть [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer), зберіть топологію «зірка» з комутатора й трьох ПК та перевірте зв'язок командою `ping`.",
+    "Подивіться на [карту підводних кабелів](https://www.submarinecablemap.com/): якими кабелями інтернет-трафік з Одеси може дістатися до Америки?"
+  ],
+  "sources": [
+    {
+      "title": "Cisco Networking Academy — Introduction to Networks",
+      "url": "https://www.netacad.com/",
+      "note": "курс CCNA з РНП, безкоштовно"
+    },
+    {
+      "title": "Computer Networking: A Top-Down Approach (Kurose, Ross)",
+      "url": "https://gaia.cs.umass.edu/kurose_ross/",
+      "note": "основний університетський підручник, на сайті — інтерактивні вправи"
+    },
+    {
+      "title": "Submarine Cable Map",
+      "url": "https://www.submarinecablemap.com/"
+    },
+    {
+      "title": "Wireshark",
+      "url": "https://www.wireshark.org/",
+      "note": "аналізатор трафіку для наступних занять"
+    }
+  ]
+}

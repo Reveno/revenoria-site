@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Матеріали курсів
-  pageTitleSuffix: " — revenoria"
+  pageTitleSuffix: " — ОФККТ"
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: null
   locale: uk-UA
-  baseUrl: revenoria-courses.pages.dev
+  baseUrl: revenoria-site.revenoise.workers.dev
   ignorePatterns:
     - private
     - templates
@@ -166,9 +166,13 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
-      links: {}
+      links:
+        "Сайт коледжу": https://okkt.od.ua/
+        "Здача робіт": /zdacha-robit
+        "Пісочниця коду": /pisochnytsia
+        "Корисне": /korysne
     layout:
       position: footer
       priority: 50

@@ -4,6 +4,7 @@ date: 2026-09-04
 tags:
   - ксак
 draft: false
+semester: 3
 ---
 # Вступ до комп'ютерної схемотехніки та її роль в ІТ
 
@@ -444,6 +445,37 @@ graph TD
 > 15. Сформулюйте принцип збереженої програми. Чому саме він робить комп'ютер універсальним і який неприємний побічний ефект має?
 > 16. Що таке вузьке місце фон Неймана і які архітектурні рішення придумані для боротьби з ним?
 > 17. Чим гарвардська архітектура відрізняється від фон-нейманівської і де її застосовують?
+
+<!-- rv:extra -->
+
+## Відео до лекції
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/O5nskjZ_GoI" title="Early Computing: Crash Course Computer Science #1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Early Computing: Crash Course Computer Science #1</b> · CrashCourse · англ., є субтитри — від арифмометрів до ENIAC · <a href="https://www.youtube.com/watch?v=O5nskjZ_GoI">YouTube</a></figcaption>
+</figure>
+
+<figure class="rv-video">
+<iframe src="https://www.youtube-nocookie.com/embed/1GSjbWt0c9M" title="Representing Numbers and Letters with Binary: Crash Course Computer Science #4" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<figcaption><b>Representing Numbers and Letters with Binary: Crash Course Computer Science #4</b> · CrashCourse · англ., є субтитри — двійкова система, байти, ASCII та Unicode · <a href="https://www.youtube.com/watch?v=1GSjbWt0c9M">YouTube</a></figcaption>
+</figure>
+
+## Практикум
+
+> [!practice] Спробуйте самі
+> 1. Переведіть свій рік народження у двійкову та шістнадцяткову системи; перевірте себе в калькуляторі ОС у режимі «Програміст».
+> 2. Відкрийте «Диспетчер завдань» → «Продуктивність» і випишіть: модель процесора, кількість ядер, обсяг кешу L1/L2/L3, обсяг ОЗП. До якого рівня абстракції з лекції належить кожен параметр?
+> 3. У [CircuitVerse](https://circuitverse.org/simulator) зберіть схему з двох перемикачів і лампи через елемент AND, потім замініть на OR. Запишіть таблицю істинності для кожного.
+> 4. Знайдіть у [віртуальному музеї](https://www.icfcst.kiev.ua/MUSEUM/) історію МЕСМ і порівняйте її з ENIAC: рік, кількість ламп, швидкодія.
+
+> [!sources] Джерела й що почитати далі
+> - [Code: The Hidden Language of Computer Hardware and Software](https://www.charlespetzold.com/code/) — Чарльз Петцольд — від азбуки Морзе до процесора, найкраща популярна книга з теми
+> - [From Nand to Tetris](https://www.nand2tetris.org/) — безкоштовний курс і симулятор: збираєте комп'ютер з елементів NAND (є в РНП)
+> - [Computer architecture — огляд понять (Wikipedia)](https://en.wikipedia.org/wiki/Computer_architecture) — з посиланнями на класичні підручники Паттерсона й Геннессі
+> - [CircuitVerse](https://circuitverse.org/simulator) — онлайн-симулятор логічних схем для практикуму
+> - [МЕСМ — перша ЕОМ континентальної Європи](https://uk.wikipedia.org/wiki/МЕСМ)
+
+<!-- /rv:extra -->
 
 ## Далі
 

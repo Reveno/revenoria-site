@@ -4,6 +4,7 @@ date: 2026-08-13
 tags:
   - ксм
 draft: false
+semester: 5
 ---
 # Стек TCP/IP: протоколи IP та ICMP
 
