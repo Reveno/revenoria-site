@@ -1,4 +1,4 @@
-// Шапка й підвал сайту курсів ОФККТ (за зразком MIT OpenCourseWare):
+// Шапка й підвал сайту «Матеріали курсів» (за зразком MIT OpenCourseWare):
 // темна смуга з назвою й меню, під нею кольорова смуга курсу з назвою сторінки.
 
 const NAV: [string, string][] = [
@@ -23,7 +23,7 @@ export const COURSE_META: Record<string, string> = {
 }
 
 export const THEMES: [string, string, string][] = [
-  ["college", "Кольори коледжу", "#0f7fc2"],
+  ["college", "Основна (синя)", "#0f7fc2"],
   ["classic", "Класична синя", "#204a80"],
   ["green", "Смарагдова", "#1f6b55"],
   ["graphite", "Графіт", "#3a3f47"],
@@ -45,9 +45,9 @@ export function bandFor(slug: string, title: string, files: FileLike[]) {
     return { meta: COURSE_META[course], title: courseTitle, href: `courses/${course}`, sameAsPage: isCourseHome }
   }
   if (slug === "index") {
-    return { meta: "Одеський фаховий коледж комп'ютерних технологій", title: "Матеріали курсів", href: null as string | null, sameAsPage: true }
+    return { meta: "Конспекти лекцій, лабораторні та практичні роботи", title: "Матеріали курсів", href: null as string | null, sameAsPage: true }
   }
-  return { meta: "Матеріали курсів ОФККТ", title, href: null as string | null, sameAsPage: true }
+  return { meta: "Матеріали курсів", title, href: null as string | null, sameAsPage: true }
 }
 
 function active(slug: string, target: string) {
@@ -71,10 +71,8 @@ export function TopBar({
       <div class="rv-bar">
         <div class="rv-in">
           <a class="rv-brand" href={basePath + "/"}>
-            <img src={basePath + "/static/brand/okkt-logo-160.png"} alt="" width={40} height={40} />
             <span>
-              <b>ОФККТ</b>
-              <small>Матеріали курсів</small>
+              <b>Матеріали курсів</b>
             </span>
           </a>
           <nav class="rv-nav" aria-label="Розділи сайту">
@@ -119,21 +117,19 @@ export function TitleBlock({ basePath }: { slug: string; title: string; basePath
     <footer class="rv-foot">
       <div class="rv-in rv-foot-in">
         <div class="rv-foot-brand">
-          <img src={basePath + "/static/brand/okkt-logo-160.png"} alt="" width={36} height={36} />
           <span>
             <b>Матеріали курсів</b>
-            Одеський фаховий коледж комп'ютерних технологій
+            Авторські конспекти й завдання викладача
           </span>
         </div>
         <nav class="rv-foot-links" aria-label="Посилання">
-          <a href="https://okkt.od.ua/">Сайт коледжу</a>
           <a href={basePath + "/biblioteka"}>Бібліотека</a>
           <a href={basePath + "/zdacha-robit"}>Здача робіт</a>
           <a href={basePath + "/pisochnytsia"}>Пісочниця коду</a>
           <a href={basePath + "/resursy"}>Ресурси</a>
         </nav>
       </div>
-      <div class="rv-in rv-foot-copy">© {year} ОФККТ · матеріали для навчання студентів коледжу</div>
+      <div class="rv-in rv-foot-copy">© {year} · Авторські матеріали викладача</div>
     </footer>
   )
 }

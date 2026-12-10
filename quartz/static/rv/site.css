@@ -36,7 +36,7 @@ html body { background: var(--rv-page); }
 .rv-bar .rv-in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 64px; }
 .rv-brand { display: flex; align-items: center; gap: 0.7rem; color: #fff !important; text-decoration: none; background: none !important; padding: 0 !important; }
 .rv-brand img { width: 40px; height: 40px; margin: 0; border-radius: 50%; background: #fff; }
-.rv-brand b { display: block; font: 700 1.15rem/1.1 var(--bodyFont); letter-spacing: 0.06em; }
+.rv-brand b { display: block; font: 700 1.15rem/1.1 var(--bodyFont); letter-spacing: 0.02em; }
 .rv-brand small { display: block; font-size: 0.8rem; opacity: 0.8; }
 .rv-nav { display: flex; align-items: center; gap: 0.1rem; }
 .rv-nav > a, .rv-theme summary {
@@ -508,4 +508,22 @@ body[data-slug="biblioteka"] .right.sidebar { display: none !important; }
   .rv-lib-tools { position: static; }
   .rv-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.2rem; }
   .rv-chips button { white-space: nowrap; }
+}
+
+/* Справжні обкладинки книг */
+.rv-cover.rv-cover-real { padding: 0; background: none; color: inherit; }
+.rv-cover.rv-cover-real img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover; border-radius: inherit; }
+
+/* Список статей: рядок-сітка «рік · текст · мітки» */
+.rv-articles { list-style: none; margin: 0.8rem 0 2.5rem; padding: 0; border-top: 2px solid var(--dark); }
+.rv-article { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) 14rem; gap: 0 1.4rem; padding: 0.95rem 0; margin: 0; border-bottom: 1px solid var(--rv-line); }
+.rv-article-year { font: 700 1.05rem/1.4 var(--bodyFont); color: var(--secondary); font-variant-numeric: tabular-nums; }
+.rv-article-title { font: 700 1.02rem/1.35 var(--bodyFont); color: var(--dark) !important; text-decoration: none !important; background: none !important; }
+.rv-article-title:hover { color: var(--secondary) !important; text-decoration: underline !important; }
+.rv-article-by { display: block; margin-top: 0.15rem; font-size: 0.85rem; color: var(--gray); }
+.rv-article-body p { margin: 0.35rem 0 0; font-size: 0.92rem; line-height: 1.5; }
+.rv-article-meta { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0.3rem; }
+@media (max-width: 760px) {
+  .rv-article { grid-template-columns: 3.4rem minmax(0, 1fr); }
+  .rv-article-meta { grid-column: 2; margin-top: 0.5rem; }
 }

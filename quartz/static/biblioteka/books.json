@@ -3,7 +3,9 @@
     "title": "Сучасний підручник з JavaScript",
     "author": "Ілля Кантор та перекладачі",
     "lang": "uk",
-    "subjects": ["web"],
+    "subjects": [
+      "web"
+    ],
     "about": "Від основ мови до DOM, подій і мережевих запитів. Повний переклад українською.",
     "url": "https://uk.javascript.info/",
     "license": "безкоштовно"
@@ -12,16 +14,22 @@
     "title": "Pro Git",
     "author": "Скотт Чакон, Бен Страуб",
     "lang": "uk",
-    "subjects": ["git", "web"],
+    "subjects": [
+      "git",
+      "web"
+    ],
     "about": "Усе про Git: коміти, гілки, злиття, робота з GitHub. Українське видання.",
     "url": "https://git-scm.com/book/uk/v2",
-    "license": "CC BY-NC-SA 3.0"
+    "license": "CC BY-NC-SA 3.0",
+    "cover": "pro-git.jpg"
   },
   {
     "title": "MDN: Вивчення веброзробки",
     "author": "Mozilla",
     "lang": "uk",
-    "subjects": ["web"],
+    "subjects": [
+      "web"
+    ],
     "about": "Покрокові уроки з HTML, CSS і JavaScript від авторів головної довідки вебу.",
     "url": "https://developer.mozilla.org/uk/docs/Learn_web_development",
     "license": "CC BY-SA 2.5"
@@ -30,7 +38,9 @@
     "title": "Learn Git Branching",
     "author": "Інтерактивний тренажер",
     "lang": "uk",
-    "subjects": ["git"],
+    "subjects": [
+      "git"
+    ],
     "about": "Гілки Git у вигляді гри: команди одразу малюються на схемі.",
     "url": "https://learngitbranching.js.org/?locale=uk",
     "license": "безкоштовно",
@@ -40,7 +50,10 @@
     "title": "Prometheus",
     "author": "Українська платформа онлайн-курсів",
     "lang": "uk",
-    "subjects": ["general", "python"],
+    "subjects": [
+      "general",
+      "python"
+    ],
     "about": "Безкоштовні курси українських університетів, зокрема з програмування та ІТ.",
     "url": "https://prometheus.org.ua/",
     "license": "безкоштовно",
@@ -50,17 +63,22 @@
     "title": "Eloquent JavaScript",
     "author": "Marijn Haverbeke",
     "lang": "en",
-    "subjects": ["web"],
+    "subjects": [
+      "web"
+    ],
     "about": "Класичний підручник з JavaScript: мова, браузер і Node.js. 4-те видання.",
     "url": "https://eloquentjavascript.net/",
     "pdf": "https://eloquentjavascript.net/Eloquent_JavaScript.pdf",
-    "license": "CC BY-NC 3.0"
+    "license": "CC BY-NC 3.0",
+    "cover": "eloquent-js.jpg"
   },
   {
     "title": "Full Stack Open",
     "author": "Гельсінський університет",
     "lang": "en",
-    "subjects": ["web"],
+    "subjects": [
+      "web"
+    ],
     "about": "React, Node.js, бази даних і тестування — повний курс сучасної веброзробки.",
     "url": "https://fullstackopen.com/en/",
     "license": "CC BY-NC-SA 3.0",
@@ -70,7 +88,9 @@
     "title": "Operating Systems: Three Easy Pieces",
     "author": "Remzi та Andrea Arpaci-Dusseau",
     "lang": "en",
-    "subjects": ["os"],
+    "subjects": [
+      "os"
+    ],
     "about": "Процеси, пам'ять, паралельність і файлові системи простою мовою. PDF по розділах.",
     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
     "license": "безкоштовно"
@@ -79,17 +99,22 @@
     "title": "The Linux Command Line",
     "author": "William Shotts",
     "lang": "en",
-    "subjects": ["os"],
+    "subjects": [
+      "os"
+    ],
     "about": "Робота в терміналі Linux від перших команд до скриптів Bash.",
     "url": "https://linuxcommand.org/tlcl.php",
     "pdf": "https://sourceforge.net/projects/linuxcommand/files/TLCL/25.12/TLCL-25.12A.pdf/download",
-    "license": "CC BY-NC-ND"
+    "license": "CC BY-NC-ND",
+    "cover": "linux-command-line.jpg"
   },
   {
     "title": "Computer Networks: A Systems Approach",
     "author": "Larry Peterson, Bruce Davie",
     "lang": "en",
-    "subjects": ["net"],
+    "subjects": [
+      "net"
+    ],
     "about": "Як побудовані мережі: від каналів зв'язку до маршрутизації та застосунків.",
     "url": "https://book.systemsapproach.org/",
     "license": "CC BY 4.0"
@@ -98,7 +123,9 @@
     "title": "Computer Networking: Principles, Protocols and Practice",
     "author": "Olivier Bonaventure",
     "lang": "en",
-    "subjects": ["net"],
+    "subjects": [
+      "net"
+    ],
     "about": "Протоколи TCP/IP, маршрутизація та практичні вправи.",
     "url": "https://www.computer-networking.info/",
     "pdf": "https://www.computer-networking.info/_downloads/d2fa2bcdefb52011ae73bffe908ba250/CNP3-2021.pdf",
@@ -108,25 +135,35 @@
     "title": "Dive into Systems",
     "author": "Matthews, Newhall, Webb",
     "lang": "en",
-    "subjects": ["arch", "os"],
+    "subjects": [
+      "arch",
+      "os"
+    ],
     "about": "Як комп'ютер виконує програму: двійкові числа, C, асемблер, кеш і паралельність.",
     "url": "https://diveintosystems.org/",
-    "license": "CC BY-NC-ND 4.0"
+    "license": "CC BY-NC-ND 4.0",
+    "cover": "dive-into-systems.jpg"
   },
   {
     "title": "Dive into Deep Learning",
     "author": "Aston Zhang та ін.",
     "lang": "en",
-    "subjects": ["nn", "python"],
+    "subjects": [
+      "nn",
+      "python"
+    ],
     "about": "Глибоке навчання з кодом на Python, який можна запускати в Colab.",
     "url": "https://d2l.ai/",
-    "license": "CC BY-SA 4.0"
+    "license": "CC BY-SA 4.0",
+    "cover": "d2l.jpg"
   },
   {
     "title": "Neural Networks and Deep Learning",
     "author": "Michael Nielsen",
     "lang": "en",
-    "subjects": ["nn"],
+    "subjects": [
+      "nn"
+    ],
     "about": "Як навчається нейромережа: зворотне поширення помилки крок за кроком.",
     "url": "http://neuralnetworksanddeeplearning.com/",
     "license": "безкоштовно"
@@ -135,18 +172,223 @@
     "title": "Deep Learning",
     "author": "Goodfellow, Bengio, Courville",
     "lang": "en",
-    "subjects": ["nn"],
+    "subjects": [
+      "nn"
+    ],
     "about": "Фундаментальний підручник з математикою глибокого навчання.",
     "url": "https://www.deeplearningbook.org/",
-    "license": "безкоштовно"
+    "license": "безкоштовно",
+    "cover": "deep-learning.jpg"
   },
   {
     "title": "Think Python",
     "author": "Allen B. Downey",
     "lang": "en",
-    "subjects": ["python"],
+    "subjects": [
+      "python"
+    ],
     "about": "Python для початківців: кожен розділ — інтерактивний блокнот. 3-тє видання.",
     "url": "https://greenteapress.com/wp/think-python-3rd-edition/",
-    "license": "CC BY-NC-SA 4.0"
+    "license": "CC BY-NC-SA 4.0",
+    "cover": "think-python.jpg"
+  },
+  {
+    "title": "Підручник з Python",
+    "author": "Python Software Foundation",
+    "lang": "uk",
+    "subjects": [
+      "python"
+    ],
+    "about": "Офіційний вступ до мови від її авторів, перекладений українською: типи, функції, модулі, класи.",
+    "url": "https://docs.python.org/uk/3/tutorial/",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "Automate the Boring Stuff with Python",
+    "author": "Al Sweigart",
+    "lang": "en",
+    "subjects": [
+      "python"
+    ],
+    "about": "Python на практичних задачах: файли, таблиці Excel, PDF, вебсторінки, листи. 3-тє видання.",
+    "url": "https://automatetheboringstuff.com/",
+    "license": "Creative Commons",
+    "cover": "automate-boring-stuff.jpg"
+  },
+  {
+    "title": "Python for Everybody",
+    "author": "Charles Severance",
+    "lang": "en",
+    "subjects": [
+      "python"
+    ],
+    "about": "Python з нуля до роботи з даними, вебом і базами SQL. До книги є відеокурс.",
+    "url": "https://www.py4e.com/book",
+    "license": "CC BY 4.0",
+    "cover": "py4e.jpg"
+  },
+  {
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Abelson, Sussman",
+    "lang": "en",
+    "subjects": [
+      "general"
+    ],
+    "about": "Легендарний підручник MIT про те, як мислити програмами: абстракції, рекурсія, інтерпретатори.",
+    "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html",
+    "pdf": "https://web.mit.edu/6.001/6.037/sicp.pdf",
+    "license": "CC BY-SA 4.0",
+    "cover": "sicp.jpg"
+  },
+  {
+    "title": "Think OS",
+    "author": "Allen B. Downey",
+    "lang": "en",
+    "subjects": [
+      "os"
+    ],
+    "about": "Коротка книга про операційні системи для тих, хто вже знає C: процеси, пам'ять, кеш, потоки.",
+    "url": "https://greenteapress.com/wp/think-os/",
+    "pdf": "https://greenteapress.com/thinkos/thinkos.pdf",
+    "license": "CC BY-NC 3.0"
+  },
+  {
+    "title": "xv6: a simple, Unix-like teaching operating system",
+    "author": "Cox, Kaashoek, Morris (MIT)",
+    "lang": "en",
+    "subjects": [
+      "os",
+      "arch"
+    ],
+    "about": "Пояснення до навчальної ОС xv6: як ядро на RISC-V керує процесами, пам'яттю й пристроями.",
+    "url": "https://pdos.csail.mit.edu/6.1810/2024/xv6/book-riscv-rev4.pdf",
+    "pdf": "https://pdos.csail.mit.edu/6.1810/2024/xv6/book-riscv-rev4.pdf",
+    "license": "безкоштовно"
+  },
+  {
+    "title": "The Missing Semester of Your CS Education",
+    "author": "MIT",
+    "lang": "en",
+    "subjects": [
+      "os",
+      "git"
+    ],
+    "about": "Те, чого не вчать на парах: термінал, Vim, Git, скрипти, налагодження й автоматизація.",
+    "url": "https://missing.csail.mit.edu/",
+    "license": "CC BY-NC-SA 4.0",
+    "kind": "course"
+  },
+  {
+    "title": "Beej's Guide to Network Programming",
+    "author": "Brian “Beej” Hall",
+    "lang": "en",
+    "subjects": [
+      "net"
+    ],
+    "about": "Сокети на C простою мовою: TCP, UDP, клієнт і сервер своїми руками.",
+    "url": "https://beej.us/guide/bgnet/",
+    "pdf": "https://beej.us/guide/bgnet/pdf/bgnet_a4_c_1.pdf",
+    "license": "безкоштовно",
+    "cover": "beej-network.jpg"
+  },
+  {
+    "title": "High Performance Browser Networking",
+    "author": "Ilya Grigorik",
+    "lang": "en",
+    "subjects": [
+      "net",
+      "web"
+    ],
+    "about": "Чому сайти бувають повільними: затримки, TCP, TLS, HTTP/2, WebSocket, мобільні мережі.",
+    "url": "https://hpbn.co/",
+    "license": "CC BY-NC-ND 4.0",
+    "cover": "hpbn.jpg"
+  },
+  {
+    "title": "You Don't Know JS Yet",
+    "author": "Kyle Simpson",
+    "lang": "en",
+    "subjects": [
+      "web"
+    ],
+    "about": "Серія коротких книг про те, як JavaScript працює насправді: області видимості, замикання, об'єкти.",
+    "url": "https://github.com/getify/You-Dont-Know-JS",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  {
+    "title": "web.dev: Learn HTML і Learn CSS",
+    "author": "Google Chrome team",
+    "lang": "en",
+    "subjects": [
+      "web"
+    ],
+    "about": "Два сучасні курси-довідники: семантична розмітка, доступність, Flexbox, Grid, адаптивність.",
+    "url": "https://web.dev/learn/css",
+    "license": "CC BY 4.0",
+    "kind": "course"
+  },
+  {
+    "title": "The Odin Project",
+    "author": "Спільнота The Odin Project",
+    "lang": "en",
+    "subjects": [
+      "web",
+      "git"
+    ],
+    "about": "Безкоштовна програма веброзробника з нуля: HTML, CSS, JavaScript, Node.js і власні проєкти.",
+    "url": "https://www.theodinproject.com/",
+    "license": "безкоштовно",
+    "kind": "course"
+  },
+  {
+    "title": "Understanding Deep Learning",
+    "author": "Simon J. D. Prince",
+    "lang": "en",
+    "subjects": [
+      "nn"
+    ],
+    "about": "Сучасний підручник 2023 року з чудовими ілюстраціями: від регресії до трансформерів і дифузії.",
+    "url": "https://udlbook.github.io/udlbook/",
+    "license": "безкоштовно",
+    "cover": "udl.jpg"
+  },
+  {
+    "title": "Mathematics for Machine Learning",
+    "author": "Deisenroth, Faisal, Ong",
+    "lang": "en",
+    "subjects": [
+      "nn"
+    ],
+    "about": "Лінійна алгебра, аналіз і ймовірності рівно в тому обсязі, що потрібен для машинного навчання.",
+    "url": "https://mml-book.github.io/",
+    "pdf": "https://mml-book.github.io/book/mml-book.pdf",
+    "license": "безкоштовно",
+    "cover": "mml.jpg"
+  },
+  {
+    "title": "Nand2Tetris",
+    "author": "Nisan, Schocken",
+    "lang": "en",
+    "subjects": [
+      "arch"
+    ],
+    "about": "Збираєте комп'ютер від логічного вентиля NAND до процесора, асемблера й ОС — у симуляторі.",
+    "url": "https://www.nand2tetris.org/",
+    "license": "безкоштовно",
+    "kind": "course"
+  },
+  {
+    "title": "CS50x",
+    "author": "Гарвардський університет",
+    "lang": "en",
+    "subjects": [
+      "general",
+      "python",
+      "web"
+    ],
+    "about": "Найвідоміший вступний курс з інформатики: C, Python, SQL, веб. Лекції з субтитрами.",
+    "url": "https://cs50.harvard.edu/x/",
+    "license": "CC BY-NC-SA 4.0",
+    "kind": "course"
   }
 ]

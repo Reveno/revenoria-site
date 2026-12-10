@@ -1,0 +1,260 @@
+[
+  {
+    "title": "What Every Programmer Should Know About Memory",
+    "author": "Ulrich Drepper",
+    "year": 2007,
+    "subjects": [
+      "arch"
+    ],
+    "lang": "en",
+    "about": "Як насправді працюють DRAM, кеші, TLB і NUMA та що з цього випливає для коду. Великий, але найкращий текст на тему.",
+    "url": "https://www.akkadia.org/drepper/cpumemory.pdf",
+    "type": "PDF"
+  },
+  {
+    "title": "The Free Lunch Is Over",
+    "author": "Herb Sutter",
+    "year": 2005,
+    "subjects": [
+      "arch"
+    ],
+    "lang": "en",
+    "about": "Чому частоти процесорів перестали рости і програмістам довелося навчитися паралельності.",
+    "url": "http://www.gotw.ca/publications/concurrency-ddj.htm",
+    "type": "Стаття"
+  },
+  {
+    "title": "Why is branch prediction important?",
+    "author": "Dan Luu",
+    "year": 2017,
+    "subjects": [
+      "arch"
+    ],
+    "lang": "en",
+    "about": "Передбачення переходів від найпростіших схем до сучасних — з числами й поясненнями.",
+    "url": "https://danluu.com/branch-prediction/",
+    "type": "Стаття"
+  },
+  {
+    "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+    "author": "David Goldberg",
+    "year": 1991,
+    "subjects": [
+      "arch",
+      "general"
+    ],
+    "lang": "en",
+    "about": "Чому 0.1 + 0.2 ≠ 0.3: стандарт IEEE 754, округлення й похибки.",
+    "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "The Absolute Minimum Every Software Developer Must Know About Unicode",
+    "author": "Joel Spolsky",
+    "year": 2003,
+    "subjects": [
+      "general",
+      "web"
+    ],
+    "lang": "en",
+    "about": "Кодування символів, UTF-8 і звідки береться «кракозябра».",
+    "url": "https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/",
+    "type": "Стаття"
+  },
+  {
+    "title": "The UNIX Time-Sharing System",
+    "author": "Dennis Ritchie, Ken Thompson",
+    "year": 1974,
+    "subjects": [
+      "os"
+    ],
+    "lang": "en",
+    "about": "Оригінальна стаття про UNIX: файлова система, процеси, оболонка. Ідеї, що живуть у Linux і macOS.",
+    "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/cacm.html",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "What even is a container?",
+    "author": "Julia Evans",
+    "year": 2016,
+    "subjects": [
+      "os"
+    ],
+    "lang": "en",
+    "about": "Контейнери без магії: простори імен, cgroups і звичайні процеси Linux.",
+    "url": "https://jvns.ca/blog/2016/10/10/what-even-is-a-container/",
+    "type": "Стаття"
+  },
+  {
+    "title": "Hints for Computer System Design",
+    "author": "Butler Lampson",
+    "year": 1983,
+    "subjects": [
+      "os",
+      "general"
+    ],
+    "lang": "en",
+    "about": "Класичні поради лауреата премії Тюрінга про те, як проєктувати системи, що працюють.",
+    "url": "https://bwlampson.site/33-Hints/WebPage.html",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "End-to-End Arguments in System Design",
+    "author": "Saltzer, Reed, Clark",
+    "year": 1984,
+    "subjects": [
+      "net"
+    ],
+    "lang": "en",
+    "about": "Принцип, на якому побудований інтернет: розумні кінцеві вузли, проста мережа.",
+    "url": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "How DNS Works",
+    "author": "DNSimple",
+    "year": 2016,
+    "subjects": [
+      "net"
+    ],
+    "lang": "en",
+    "about": "Комікс про те, як браузер дізнається IP-адресу сайту.",
+    "url": "https://howdns.works/",
+    "type": "Комікс"
+  },
+  {
+    "title": "The Road to QUIC",
+    "author": "Cloudflare",
+    "year": 2018,
+    "subjects": [
+      "net",
+      "web"
+    ],
+    "lang": "en",
+    "about": "Навіщо поверх UDP придумали новий транспорт і як він прискорює HTTP/3.",
+    "url": "https://blog.cloudflare.com/the-road-to-quic/",
+    "type": "Стаття"
+  },
+  {
+    "title": "Як працює веб",
+    "author": "MDN",
+    "year": null,
+    "subjects": [
+      "web",
+      "net"
+    ],
+    "lang": "uk",
+    "about": "Що відбувається між введенням адреси й появою сторінки: клієнт, сервер, DNS, HTTP.",
+    "url": "https://developer.mozilla.org/uk/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+    "type": "Довідка"
+  },
+  {
+    "title": "Огляд HTTP",
+    "author": "MDN",
+    "year": null,
+    "subjects": [
+      "web",
+      "net"
+    ],
+    "lang": "uk",
+    "about": "Запити й відповіді, методи, заголовки, коди стану — основа роботи вебу.",
+    "url": "https://developer.mozilla.org/uk/docs/Web/HTTP/Guides/Overview",
+    "type": "Довідка"
+  },
+  {
+    "title": "Inside look at modern web browser",
+    "author": "Mariko Kosaka (Google)",
+    "year": 2018,
+    "subjects": [
+      "web"
+    ],
+    "lang": "en",
+    "about": "Серія з чотирьох ілюстрованих статей: процеси браузера, навігація, рендеринг, події.",
+    "url": "https://developer.chrome.com/blog/inside-browser-part1",
+    "type": "Стаття"
+  },
+  {
+    "title": "How browsers work",
+    "author": "Tali Garsiel, Paul Irish",
+    "year": 2011,
+    "subjects": [
+      "web"
+    ],
+    "lang": "en",
+    "about": "Від HTML до пікселів: парсинг, дерево DOM, CSSOM, розкладка й малювання.",
+    "url": "https://web.dev/articles/howbrowserswork",
+    "type": "Стаття"
+  },
+  {
+    "title": "A successful Git branching model",
+    "author": "Vincent Driessen",
+    "year": 2010,
+    "subjects": [
+      "git"
+    ],
+    "lang": "en",
+    "about": "Модель гілок Git Flow: main, develop, feature, release. Зверніть увагу на примітку автора 2020 року.",
+    "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+    "type": "Стаття"
+  },
+  {
+    "title": "How to Write a Git Commit Message",
+    "author": "Chris Beams",
+    "year": 2014,
+    "subjects": [
+      "git"
+    ],
+    "lang": "en",
+    "about": "Сім правил хорошого повідомлення коміту — коротко й з прикладами.",
+    "url": "https://cbea.ms/git-commit/",
+    "type": "Стаття"
+  },
+  {
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "author": "Krizhevsky, Sutskever, Hinton",
+    "year": 2012,
+    "subjects": [
+      "nn"
+    ],
+    "lang": "en",
+    "about": "AlexNet — стаття, з якої почався бум глибокого навчання.",
+    "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "Attention Is All You Need",
+    "author": "Vaswani та ін.",
+    "year": 2017,
+    "subjects": [
+      "nn"
+    ],
+    "lang": "en",
+    "about": "Архітектура «трансформер», на якій побудовані сучасні мовні моделі.",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "A Few Useful Things to Know About Machine Learning",
+    "author": "Pedro Domingos",
+    "year": 2012,
+    "subjects": [
+      "nn"
+    ],
+    "lang": "en",
+    "about": "Дванадцять уроків про машинне навчання, яких немає в підручниках: перенавчання, ознаки, дані.",
+    "url": "https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf",
+    "type": "Наукова стаття"
+  },
+  {
+    "title": "A Recipe for Training Neural Networks",
+    "author": "Andrej Karpathy",
+    "year": 2019,
+    "subjects": [
+      "nn"
+    ],
+    "lang": "en",
+    "about": "Практичний порядок дій під час навчання нейромережі й типові помилки.",
+    "url": "https://karpathy.github.io/2019/04/25/recipe/",
+    "type": "Стаття"
+  }
+]

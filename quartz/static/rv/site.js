@@ -603,6 +603,10 @@
   var KINDS_UI = { all: "Усе", book: "Книги", pdf: "Є PDF", course: "Курси", own: "Від викладача" }
 
   function cover(b) {
+    if (b.cover) {
+      return '<div class="rv-cover rv-cover-real"><img src="' + root() + "/static/biblioteka/covers/" + esc(b.cover) +
+        '" alt="Обкладинка: ' + esc(b.title) + '" loading="lazy" width="160" height="220"></div>'
+    }
     var subj = SUBJECTS[b.subjects[0]] || SUBJECTS.general
     var words = b.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean)
     var mono = (words[0] ? words[0][0] : "") + (words[1] ? words[1][0] : "")
@@ -684,6 +688,42 @@
     }).catch(function () { host.textContent = "Не вдалося завантажити список книг." })
   }
 
+  /* ---------- Бібліотека: список статей ---------- */
+  function articles() {
+    var host = document.getElementById("rv-articles")
+    if (!host || host.dataset.ready) return
+    host.dataset.ready = "1"
+    fetch(root() + "/static/biblioteka/articles.json").then(function (r) { return r.json() }).then(function (list) {
+      var subj = "all"
+      var used = {}
+      list.forEach(function (a) { a.subjects.forEach(function (x) { used[x] = 1 }) })
+      var map = { all: "Усі теми" }
+      Object.keys(SUBJECTS).forEach(function (k) { if (used[k]) map[k] = SUBJECTS[k][0] })
+      host.innerHTML = '<div class="rv-chips" role="group" aria-label="Тема статей">' + Object.keys(map).map(function (k) {
+        return '<button type="button" data-v="' + k + '">' + map[k] + "</button>"
+      }).join("") + '</div><ol class="rv-articles"></ol>'
+      var ol = host.querySelector(".rv-articles")
+      function render() {
+        host.querySelectorAll(".rv-chips button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === subj ? "true" : "false") })
+        ol.innerHTML = list.filter(function (a) { return subj === "all" || a.subjects.indexOf(subj) >= 0 }).map(function (a) {
+          return '<li class="rv-article">' +
+            '<span class="rv-article-year">' + (a.year || "—") + "</span>" +
+            '<div class="rv-article-body"><a class="rv-article-title" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.title) + "</a>" +
+            '<span class="rv-article-by">' + esc(a.author) + "</span>" +
+            '<p>' + esc(a.about) + "</p></div>" +
+            '<div class="rv-article-meta"><span class="rv-tag">' + esc(a.type) + "</span>" +
+            '<span class="rv-tag">' + (a.lang === "uk" ? "UA" : "EN") + "</span>" +
+            a.subjects.map(function (x) { return '<span class="rv-tag">' + (SUBJECTS[x] || [x])[0] + "</span>" }).join("") + "</div></li>"
+        }).join("")
+      }
+      host.querySelector(".rv-chips").addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return
+        subj = b.dataset.v; render()
+      })
+      render()
+    }).catch(function () { host.textContent = "Не вдалося завантажити список статей." })
+  }
+
   /* ---------- Зовнішні посилання й файли — у новій вкладці ---------- */
   function newTabLinks() {
     document.querySelectorAll("a[href]").forEach(function (a) {
@@ -697,7 +737,7 @@
   }
 
   function init() {
-    ;[tidy, themePicker, courseInfo, library, newTabLinks, semesterNote, tryLink, submitPanel, classesTable, playgroundPage, codeTools, assetsPage].forEach(function (f) {
+    ;[tidy, themePicker, courseInfo, library, articles, newTabLinks, semesterNote, tryLink, submitPanel, classesTable, playgroundPage, codeTools, assetsPage].forEach(function (f) {
       try { f() } catch (e) { console.error("[rv]", e) }
     })
   }
